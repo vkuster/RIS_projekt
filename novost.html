@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Web mjesto zoološkog vrta</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.6.4/dist/jquery.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    <style>
+        .fakeimg {
+            height: 200px;
+            background: #aaa;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="change-color">
+            <nav class="navbar navbar-expand-lg navbar-light bg-light">
+                <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12 header-class">
+                    <a href="index.html"><img src="slike/papiga.png" alt="Logo"></a>
+                    <a class="navbar-brand" href="index.html">Animalium</a>
+                </div>
+                <button class="navbar-toggler ml-auto" type="button" data-toggle="collapse"
+                    data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ml-auto">
+                        <li class="nav-item">
+                            <a class="nav-link sporedni-izbornik trenutna-pozicija" href="novosti.html">Novosti</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link sporedni-izbornik" href="kontakt.html">Kontakt</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link sporedni-izbornik" href="o-nama.html">O nama</a>
+                        </li>
+                    </ul>
+                    <form class="form-inline my-2 my-lg-0">
+                        <input class="form-control mr-sm-2" type="search" placeholder="Pretraži..." aria-label="Search">
+                        <button class="btn btn-outline-success my-2 my-sm-0" type="submit">Pretraži</button>
+                    </form>
+                </div>
+            </nav>
+        </div>
+        <div class="change-background-color">
+            <nav class="navbar navbar-expand-lg navbar-light bg-light">
+                <button class="navbar-toggler ml-auto" type="button" data-toggle="collapse" data-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ml-auto">
+                        <li class="nav-item active">
+                            <a class="nav-link glavni-izbornik" href="index.html">POČETNA <span
+                                    class="sr-only">(current)</span></a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle glavni-izbornik" href="informacije.html" role="button"
+                                data-toggle="dropdown" aria-expanded="false">INFORMACIJE</a>
+                            <div class="dropdown-menu">
+                                <a class="dropdown-item" href="informacije.html">Sve informacije</a>
+                                <a class="dropdown-item" href="radno-vrijeme.html">Radno vrijeme</a>
+                                <a class="dropdown-item" href="cijene-ulaznica.html">Cijene ulaznica</a>
+                                <a class="dropdown-item" href="pravila-ponasanja.html">Pravila ponašanja</a>
+                                <a class="dropdown-item" href="karta.html">Karta zoološkog vrta</a>
+                            </div>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle glavni-izbornik" href="zivotinje.html" role="button"
+                                data-toggle="dropdown" aria-expanded="false">ŽIVOTINJE</a>
+                            <div class="dropdown-menu">
+                                <a class="dropdown-item" href="zivotinje.html">Sve životinje</a>
+                                <a class="dropdown-item" href="lav.html">Sisavci</a>
+                                <a class="dropdown-item" href="lav.html">Ptice</a>
+                                <a class="dropdown-item" href="lav.html">Ribe</a>
+                                <a class="dropdown-item" href="lav.html">Vodozemci</a>
+                                <a class="dropdown-item" href="lav.html">Gmazovi</a>
+                                <a class="dropdown-item" href="lav.html">Beskralježnjaci</a>
+                            </div>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle glavni-izbornik" href="edukacija.html" role="button"
+                                data-toggle="dropdown" aria-expanded="false">EDUKACIJA</a>
+                            <div class="dropdown-menu">
+                                <a class="dropdown-item" href="edukacija.html">Odabir edukativnih programa</a>
+                                <a class="dropdown-item" href="skolski-programi.html">Školski programi</a>
+                                <a class="dropdown-item" href="ugrozene-vrste.html">Ugrožene vrste</a>
+                            </div>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link glavni-izbornik" href="projekti.html">PROJEKTI</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link glavni-izbornik" href="ukljuci-se.html">UKLJUČI SE</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="rezervacija-ulaznica.html" class="btn custom-btn" role="button">REZERVACIJA
+                                ULAZNICA</a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="index.html">Početna</a></li>
+            <li class="breadcrumb-item"><a href="novosti.html">Novosti</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Besplatni Edukativni Program za Svjetski Dan Pande</li>
+        </ol>
+    </nav>
+
+    <div class="container-fluid kopija">
+        <div class="row">
+            <div class="col-6 col-md-4 col-lg-3 banner-sredina">
+                <h1 class="moji-naslovi">Novosti</h1>
+            </div>
+        </div>
+    </div>
+
+    <div class="tamnozelena">
+        <div class="container svijetla">
+            <h3 class="moji-naslovi bez-tekst">Besplatni Edukativni Program za Svjetski Dan Pande</h3>
+            <p class="moji-tekstovi">Objavljeno: 13.6.2024.</p>
+            <p class="moji-tekstovi bez-tekst">
+                Povodom Svjetskog dana pande, pozivamo vas da se pridružite našem besplatnom edukativnom programu kako
+                biste saznali više o jednoj od najugroženijih vrsta na svijetu. Uživajte u interaktivnim prezentacijama,
+                fascinantnim činjenicama i pričama o životu pandi, dok se upuštate u avanturu otkrivanja njihove
+                važnosti za očuvanje biodiverziteta. Pridružite nam se kako bismo zajedno proslavili ove predivne
+                životinje i naučili kako možemo doprinijeti njihovoj zaštiti u divljini.
+            </p>
+            <div class="row razmak-slike">
+                <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12">
+                    <img src="slike/lisica.jpg" class="img-fluid" alt="Novosti">
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12">
+                    <img src="slike/panda.jpg" class="img-fluid" alt="Novosti">
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12">
+                    <img src="slike/papige.jpg" class="img-fluid" alt="Novosti">
+                </div>
+            </div>
+            <p class="moji-tekstovi bez-tekst">
+                Želite li više od samog učenja? Postanite aktivni sudionik u upravljanju krizom i pridružite se našoj
+                akciji spašavanja pandi. Dobit ćete priliku sudjelovati u simulacijama spašavanja, obuku o pružanju prve
+                pomoći i razgovorima o strategijama očuvanja populacija pandi u divljini. Vaša angažiranost može
+                napraviti razliku u budućnosti ovih prekrasnih stvorenja. Prijavite se danas i postanite dio globalnog
+                napora za očuvanje pandi i njihovih staništa.
+            </p>
+        </div>
+    </div>
+
+    <footer>
+        <div class="prvi-dio">
+            <div class="container za-podnozje">
+                <div class="row">
+                    <div class="col-sm-3 ik-kart">
+                        <a href="https://www.facebook.com/" target="_blank"><i
+                                class="fa fa-facebook-official ikone-podnozje" aria-hidden="true"></i></a>
+                    </div>
+                    <div class="col-sm-3 ik-kart">
+                        <a href="https://www.instagram.com/" target="_blank"><i class="fa fa-instagram ikone-podnozje"
+                                aria-hidden="true"></i></a>
+                    </div>
+                    <div class="col-sm-3 ik-kart">
+                        <a href="https://x.com/" target="_blank"><i class="fa fa-twitter ikone-podnozje"
+                                aria-hidden="true"></i></a>
+                    </div>
+                    <div class="col-sm-3 ik-kart">
+                        <a href="https://www.youtube.com/" target="_blank"><i class="fa fa-youtube-play ikone-podnozje"
+                                aria-hidden="true"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="drugi-dio">
+            <div class="container za-podnozje">
+                <div class="row justify-content-center">
+                    <div class="col-sm-3">
+                        <h5 class="moji-naslovi podnozje-naslovi">O nama</h5>
+                        <p class="tekst-podnozje">Nam quam nunc, blandit vel, luctus pulvinar, hendrerit id, lorem.
+                            Maecenas nec odio et ante tincidunt tempus.</p>
+                    </div>
+                    <div class="col-sm-3">
+                        <h5 class="moji-naslovi podnozje-naslovi">Kontakt</h5>
+                        <p class="text-left tekst-podnozje">Adresa: Kriva ulica 23<br>Telefon: 042 123
+                            456<br>E-mail:
+                            zoovrt90@gmail.com</p>
+                    </div>
+                    <div class="col-sm-3">
+                        <h5 class="moji-naslovi podnozje-naslovi">Karta zoo vrta</h5>
+                        <a href="karta.html"><i class="fa fa-map karta-podnozje" aria-hidden="true"></i></a>
+                    </div>
+                    <div class="col-sm-3">
+                        <h5 class="moji-naslovi podnozje-naslovi">Korisni linkovi</h5>
+                        <a href="radno-vrijeme.html" class="linkovi-podnozje">Radno vrijeme</a>
+                        <a href="cijene-ulaznica.html" class="linkovi-podnozje">Cijene ulaznica</a>
+                        <a href="pravila-ponasanja.html" class="linkovi-podnozje">Pravila ponašanja</a>
+                    </div>
+                </div>
+                <hr class="my-2 linija">
+                <div class="ik-kart">
+                    <p class="tekst-podnozje">&copy; 2024 ZOO</p>
+                </div>
+            </div>
+        </div>
+
+
+    </footer>
+
+
+</body>
+
+</html>

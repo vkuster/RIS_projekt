@@ -1,4 +1,4 @@
-# Web mjesto zoološkog vrta
+# Web aplikacija zoološkog vrta
 
 ## Opis projekta
 Cilj ovog projekta je izrada web mjesta koje predstavlja fiktivan zoološki vrt u kojem obitavaju različite vrste životinja. Web mjesto omogućuje korisnicima pregled informacija i fotografija o životinjama koje su razvrstane u kategorije: sisavci, gmazovi, ptice, ribe, vodozemci i beskralježnjaci.
